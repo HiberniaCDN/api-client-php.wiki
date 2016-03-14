@@ -1,5 +1,3 @@
-### Installing from GitHub
-
 Clone from GitHub
 ```
 $ git clone git@github.com:HiberniaCDN/api-client-php.git
