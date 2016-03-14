@@ -1,4 +1,5 @@
-### You can install via [Composer](https://getcomposer.org)
+You can install via [Composer](https://getcomposer.org)
+
 Create composer.json like following
 ```
 {
